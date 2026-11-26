@@ -1,0 +1,44 @@
+[
+ {
+  "id": 190362,
+  "name": "明音凛",
+  "displayName": "明音凛 R18 - weapon",
+  "weaponType": "",
+  "element": "Paperplane",
+  "gender": "Female",
+  "region": "",
+  "rarity": 5,
+  "directory": "chars/char0",
+  "image": "Covers/char0.png",
+  "pmx": "weapon.pmx",
+  "base": "https://carlutic.github.io/paperplane_36/"
+ },
+ {
+  "id": 190363,
+  "name": "普丽瓦蒂",
+  "displayName": "普丽瓦蒂 - PrivatyUnkindMaidVer1NANODASP",
+  "weaponType": "",
+  "element": "Paperplane",
+  "gender": "Female",
+  "region": "",
+  "rarity": 5,
+  "directory": "chars/char1",
+  "image": "Covers/char1.png",
+  "pmx": "PrivatyUnkindMaidVer1NANODASP.pmx",
+  "base": "https://carlutic.github.io/paperplane_36/"
+ },
+ {
+  "id": 190364,
+  "name": "李织烟",
+  "displayName": "李织烟 By tdzg",
+  "weaponType": "",
+  "element": "Paperplane",
+  "gender": "Female",
+  "region": "",
+  "rarity": 5,
+  "directory": "chars/char2",
+  "image": "Covers/char2.png",
+  "pmx": "李织烟 R18.pmx",
+  "base": "https://carlutic.github.io/paperplane_36/"
+ }
+]

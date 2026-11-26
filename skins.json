@@ -1,0 +1,58 @@
+[
+ {
+  "id": 191480,
+  "name": "明音凛",
+  "displayName": "明音凛 R18 - 明音凛 R18",
+  "weaponType": "",
+  "element": "Paperplane",
+  "gender": "Female",
+  "region": "",
+  "rarity": 5,
+  "directory": "chars/char0",
+  "image": "Covers/char0.png",
+  "pmx": "明音凛 R18.pmx",
+  "base": "https://carlutic.github.io/paperplane_36/"
+ },
+ {
+  "id": 191481,
+  "name": "普丽瓦蒂",
+  "displayName": "普丽瓦蒂 - Privatysavagelover1NANODA_SP",
+  "weaponType": "",
+  "element": "Paperplane",
+  "gender": "Female",
+  "region": "",
+  "rarity": 5,
+  "directory": "chars/char1",
+  "image": "Covers/char1.png",
+  "pmx": "Privatysavagelover1NANODA_SP.pmx",
+  "base": "https://carlutic.github.io/paperplane_36/"
+ },
+ {
+  "id": 191482,
+  "name": "普丽瓦蒂",
+  "displayName": "普丽瓦蒂 - Privatysavageloverbullet",
+  "weaponType": "",
+  "element": "Paperplane",
+  "gender": "Female",
+  "region": "",
+  "rarity": 5,
+  "directory": "chars/char1",
+  "image": "Covers/char1.png",
+  "pmx": "Privatysavageloverbullet.pmx",
+  "base": "https://carlutic.github.io/paperplane_36/"
+ },
+ {
+  "id": 191483,
+  "name": "普丽瓦蒂",
+  "displayName": "普丽瓦蒂 - rice omelette",
+  "weaponType": "",
+  "element": "Paperplane",
+  "gender": "Female",
+  "region": "",
+  "rarity": 5,
+  "directory": "chars/char1",
+  "image": "Covers/char1.png",
+  "pmx": "rice omelette.pmx",
+  "base": "https://carlutic.github.io/paperplane_36/"
+ }
+]
